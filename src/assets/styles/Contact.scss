@@ -1,0 +1,92 @@
+.contact_wrapper svg {
+  font-size: 1em;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.contact-form {
+  padding-top: 20px;
+
+  button {
+    float: right;
+    background-color: white;
+    color: #050f0b;
+  }
+
+  button:hover {
+    background-color: #5000ca;
+    color: white;
+  }
+
+  fieldset {
+    background-color: white;
+  }
+}
+
+label {
+  font-size: 1.2rem;
+  font-family: 'DomaineDispNar-Medium', sans-serif;
+}
+
+.form-flex {
+  display: flex;
+  gap: 15px;
+  padding-bottom: 15px;
+}
+
+.form-flex .MuiFormControl-root {
+  width: 100%;
+}
+
+form {
+  width: 100% !important;
+}
+
+.body-form {
+  width: 100% !important;
+  margin-bottom: 15px !important;
+}
+
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 35px;
+
+    .contact-link {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        font-size: 1.1rem;
+        font-weight: 700;
+        text-decoration: none;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+
+        svg {
+            font-size: 2rem;
+        }
+
+        &:hover {
+            transform: translateX(6px);
+            opacity: 0.8;
+        }
+    }
+
+    .email-link {
+        color: #EA4335;
+    }
+
+    .linkedin-link {
+        color: #0A66C2;
+    }
+
+    .github-link {
+        color: #ffffff;
+    }
+
+    .whatsapp-link {
+        color: #25D366;
+    }
+}

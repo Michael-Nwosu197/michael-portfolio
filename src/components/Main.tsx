@@ -1,0 +1,92 @@
+
+import React from "react";
+import profileImage from "../assets/images/profile.png";
+import GitHubIcon from "@mui/icons-material/GitHub";
+import LinkedInIcon from "@mui/icons-material/LinkedIn";
+import "../assets/styles/Main.scss";
+
+function Main() {
+  return (
+    <div className="container">
+      <div className="about-section">
+
+        <div className="image-wrapper">
+  <img
+    src={profileImage}
+    alt="Nwosu Michael Ugochukwu"
+    className="profile-image"
+  />
+</div>
+
+        <div className="content">
+
+          <div className="social_icons">
+            <a
+              href="https://github.com/Michael-Nwosu197"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+            >
+              <GitHubIcon />
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/ugochukwu-nwosu-6690b7320"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+            >
+              <LinkedInIcon />
+            </a>
+          </div>
+
+          <h1>
+            Nwosu Michael
+            <br />
+            Ugochukwu
+          </h1>
+
+          <h2>Data Analyst | Data Scientist</h2>
+
+          <p>
+            I transform data into meaningful insights through
+            data analysis, visualization and analytical
+            problem-solving. I am passionate about discovering
+            patterns in data and supporting better
+            decision-making.
+          </p>
+          <a
+  href="/Michael_Nwosu_CV.pdf"
+  className="cv-button"
+  download
+>
+  Download CV
+</a>
+
+          <div className="mobile_social_icons">
+            <a
+              href="https://github.com/Michael-Nwosu197"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+            >
+              <GitHubIcon />
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/ugochukwu-nwosu-6690b7320"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+            >
+              <LinkedInIcon />
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Main;
