@@ -31,7 +31,7 @@ function Contact() {
               rel="noreferrer"
             >
               <LinkedInIcon />
-              <span>LinkedIn</span>
+              <span>LinkedIn</span>npm run build
             </a>
 
             <a
